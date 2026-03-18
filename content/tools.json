@@ -1,0 +1,281 @@
+[
+  {
+    "name": "Cursor",
+    "description": "AI-first code editor built on VS Code. Write, edit, and debug with AI that understands your entire codebase.",
+    "category": "Coding",
+    "rating": 4.8,
+    "pricing": "Free tier / $20/mo Pro",
+    "url": "https://cursor.com",
+    "tags": ["code editor", "AI coding", "VS Code"]
+  },
+  {
+    "name": "Claude",
+    "description": "Anthropic's most capable AI assistant. Best-in-class for reasoning, coding, and long documents.",
+    "category": "Coding",
+    "rating": 4.9,
+    "pricing": "Free / $20/mo Pro",
+    "url": "https://claude.ai",
+    "tags": ["AI assistant", "coding", "reasoning"]
+  },
+  {
+    "name": "GitHub Copilot",
+    "description": "AI pair programmer that suggests code completions in real-time. Works in VS Code, JetBrains, and more.",
+    "category": "Coding",
+    "rating": 4.6,
+    "pricing": "$10/mo Individual",
+    "url": "https://github.com/features/copilot",
+    "tags": ["code completion", "pair programming", "IDE"]
+  },
+  {
+    "name": "Replit",
+    "description": "Cloud IDE with AI code generation. Build, share, and deploy apps from your browser.",
+    "category": "Coding",
+    "rating": 4.4,
+    "pricing": "Free / $25/mo Pro",
+    "url": "https://replit.com",
+    "tags": ["cloud IDE", "deployment", "collaboration"]
+  },
+  {
+    "name": "Codex CLI",
+    "description": "OpenAI's command-line coding agent. Autonomous code generation and execution.",
+    "category": "Coding",
+    "rating": 4.5,
+    "pricing": "Usage-based",
+    "url": "https://openai.com/codex",
+    "tags": ["CLI", "autonomous coding", "terminal"]
+  },
+  {
+    "name": "Bolt",
+    "description": "AI full-stack engineer that builds complete apps from prompts. Ships to production in minutes.",
+    "category": "Coding",
+    "rating": 4.3,
+    "pricing": "Free tier / $20/mo",
+    "url": "https://bolt.new",
+    "tags": ["full-stack", "app builder", "rapid prototyping"]
+  },
+  {
+    "name": "Midjourney",
+    "description": "Industry-leading AI image generation. Stunning photorealistic and artistic outputs.",
+    "category": "Design",
+    "rating": 4.8,
+    "pricing": "$10/mo Basic",
+    "url": "https://midjourney.com",
+    "tags": ["image generation", "art", "creative"]
+  },
+  {
+    "name": "Figma AI",
+    "description": "AI-powered design features inside Figma. Auto-layout, generate designs from text, smart suggestions.",
+    "category": "Design",
+    "rating": 4.5,
+    "pricing": "Free / $15/mo Pro",
+    "url": "https://figma.com",
+    "tags": ["UI design", "prototyping", "collaboration"]
+  },
+  {
+    "name": "DALL-E 3",
+    "description": "OpenAI's image generator with precise prompt following. Integrated into ChatGPT.",
+    "category": "Design",
+    "rating": 4.4,
+    "pricing": "Included with ChatGPT Plus",
+    "url": "https://openai.com/dall-e-3",
+    "tags": ["image generation", "creative", "text-to-image"]
+  },
+  {
+    "name": "Canva AI",
+    "description": "AI design tools inside Canva. Magic Resize, background removal, text-to-image, and more.",
+    "category": "Design",
+    "rating": 4.6,
+    "pricing": "Free / $13/mo Pro",
+    "url": "https://canva.com",
+    "tags": ["graphic design", "templates", "social media"]
+  },
+  {
+    "name": "Jasper",
+    "description": "AI marketing copy generator. Blog posts, ads, emails, social media — trained on high-converting copy.",
+    "category": "Marketing",
+    "rating": 4.4,
+    "pricing": "$49/mo Creator",
+    "url": "https://jasper.ai",
+    "tags": ["copywriting", "marketing", "content"]
+  },
+  {
+    "name": "Copy.ai",
+    "description": "AI-powered marketing workflows. Generate copy, automate campaigns, and scale content production.",
+    "category": "Marketing",
+    "rating": 4.3,
+    "pricing": "Free / $49/mo Pro",
+    "url": "https://copy.ai",
+    "tags": ["copywriting", "automation", "workflows"]
+  },
+  {
+    "name": "Surfer SEO",
+    "description": "AI-powered SEO content optimization. Write articles that rank with real-time scoring.",
+    "category": "Marketing",
+    "rating": 4.5,
+    "pricing": "$89/mo Essential",
+    "url": "https://surferseo.com",
+    "tags": ["SEO", "content optimization", "ranking"]
+  },
+  {
+    "name": "Synthesia",
+    "description": "Create AI videos with realistic avatars. No cameras, no actors, no studios.",
+    "category": "Video",
+    "rating": 4.5,
+    "pricing": "$22/mo Starter",
+    "url": "https://synthesia.io",
+    "tags": ["video generation", "AI avatars", "training videos"]
+  },
+  {
+    "name": "Runway",
+    "description": "AI video editing and generation suite. Gen-2 video generation, background removal, and more.",
+    "category": "Video",
+    "rating": 4.6,
+    "pricing": "Free / $15/mo Standard",
+    "url": "https://runwayml.com",
+    "tags": ["video editing", "generation", "VFX"]
+  },
+  {
+    "name": "Descript",
+    "description": "Edit video by editing text. AI transcription, screen recording, and one-click publishing.",
+    "category": "Video",
+    "rating": 4.5,
+    "pricing": "Free / $24/mo Pro",
+    "url": "https://descript.com",
+    "tags": ["video editing", "transcription", "podcasting"]
+  },
+  {
+    "name": "ElevenLabs",
+    "description": "Ultra-realistic AI voices. Text-to-speech, voice cloning, and real-time dubbing.",
+    "category": "Audio",
+    "rating": 4.8,
+    "pricing": "Free / $5/mo Starter",
+    "url": "https://elevenlabs.io",
+    "tags": ["text-to-speech", "voice cloning", "dubbing"]
+  },
+  {
+    "name": "Suno",
+    "description": "Create full songs from text prompts. Vocals, instruments, and production — all AI-generated.",
+    "category": "Audio",
+    "rating": 4.6,
+    "pricing": "Free / $10/mo Pro",
+    "url": "https://suno.ai",
+    "tags": ["music generation", "songwriting", "creative"]
+  },
+  {
+    "name": "Notion AI",
+    "description": "AI writing and organization inside your workspace. Summarize, brainstorm, draft, and translate.",
+    "category": "Productivity",
+    "rating": 4.5,
+    "pricing": "$10/mo add-on",
+    "url": "https://notion.so",
+    "tags": ["writing", "notes", "workspace"]
+  },
+  {
+    "name": "Otter.ai",
+    "description": "AI meeting transcription and notes. Auto-joins meetings, generates summaries and action items.",
+    "category": "Productivity",
+    "rating": 4.4,
+    "pricing": "Free / $17/mo Pro",
+    "url": "https://otter.ai",
+    "tags": ["transcription", "meetings", "notes"]
+  },
+  {
+    "name": "Perplexity",
+    "description": "AI-powered search engine with citations. Get answers with sources, not just links.",
+    "category": "Productivity",
+    "rating": 4.7,
+    "pricing": "Free / $20/mo Pro",
+    "url": "https://perplexity.ai",
+    "tags": ["search", "research", "citations"]
+  },
+  {
+    "name": "Granola",
+    "description": "AI note-taking that listens to your meetings and creates structured notes automatically.",
+    "category": "Productivity",
+    "rating": 4.3,
+    "pricing": "Free / $10/mo Pro",
+    "url": "https://granola.so",
+    "tags": ["meetings", "notes", "transcription"]
+  },
+  {
+    "name": "Tome",
+    "description": "AI-powered presentations. Generate slides, narratives, and visuals from a brief.",
+    "category": "Business",
+    "rating": 4.2,
+    "pricing": "Free / $16/mo Pro",
+    "url": "https://tome.app",
+    "tags": ["presentations", "slides", "storytelling"]
+  },
+  {
+    "name": "Fireflies.ai",
+    "description": "AI meeting assistant. Records, transcribes, and summarizes meetings across platforms.",
+    "category": "Business",
+    "rating": 4.4,
+    "pricing": "Free / $18/mo Pro",
+    "url": "https://fireflies.ai",
+    "tags": ["meetings", "CRM", "transcription"]
+  },
+  {
+    "name": "ChatGPT",
+    "description": "OpenAI's general-purpose AI assistant. Coding, writing, analysis, and more with GPT-4.",
+    "category": "Productivity",
+    "rating": 4.7,
+    "pricing": "Free / $20/mo Plus",
+    "url": "https://chat.openai.com",
+    "tags": ["AI assistant", "general purpose", "coding"]
+  },
+  {
+    "name": "Gemini",
+    "description": "Google's multimodal AI. Search integration, long context, and deep Google Workspace integration.",
+    "category": "Productivity",
+    "rating": 4.3,
+    "pricing": "Free / $20/mo Advanced",
+    "url": "https://gemini.google.com",
+    "tags": ["AI assistant", "Google", "multimodal"]
+  },
+  {
+    "name": "v0 by Vercel",
+    "description": "AI UI component generator. Describe what you want, get production-ready React + Tailwind code.",
+    "category": "Coding",
+    "rating": 4.5,
+    "pricing": "Free / $20/mo Premium",
+    "url": "https://v0.dev",
+    "tags": ["UI generation", "React", "Tailwind"]
+  },
+  {
+    "name": "Lovable",
+    "description": "AI app builder. Describe your app, get a working prototype with full-stack code.",
+    "category": "Coding",
+    "rating": 4.3,
+    "pricing": "Free tier / $20/mo",
+    "url": "https://lovable.dev",
+    "tags": ["app builder", "prototyping", "full-stack"]
+  },
+  {
+    "name": "Gamma",
+    "description": "AI-powered presentations and documents. Create polished decks in minutes, not hours.",
+    "category": "Business",
+    "rating": 4.4,
+    "pricing": "Free / $10/mo Plus",
+    "url": "https://gamma.app",
+    "tags": ["presentations", "documents", "design"]
+  },
+  {
+    "name": "Writesonic",
+    "description": "AI writing tool for marketers. SEO articles, product descriptions, ads in multiple languages.",
+    "category": "Writing",
+    "rating": 4.2,
+    "pricing": "Free / $16/mo",
+    "url": "https://writesonic.com",
+    "tags": ["writing", "SEO", "marketing"]
+  },
+  {
+    "name": "Grammarly",
+    "description": "AI writing assistant for grammar, tone, and clarity. Works everywhere you write.",
+    "category": "Writing",
+    "rating": 4.6,
+    "pricing": "Free / $12/mo Premium",
+    "url": "https://grammarly.com",
+    "tags": ["grammar", "writing", "editing"]
+  }
+]
