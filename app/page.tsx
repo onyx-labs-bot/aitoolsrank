@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import toolsData from "../../content/tools.json";
+import toolsData from "../content/tools.json";
 
 type Tool = { name: string; description: string; category: string; rating: number; pricing: string; url: string; tags: string[] };
 
